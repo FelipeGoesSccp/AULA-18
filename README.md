@@ -2,6 +2,22 @@
 
 App mobile (React + Vite + Tailwind + Capacitor + Supabase) para motoristas comprovarem entregas com foto, GPS e notificação local.
 
+## Telas do aplicativo
+
+Capturas do app rodando em um celular Android (APK gerado pelo GitHub Actions).
+
+| Login | Dashboard | Nova entrega |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-login.jpeg" width="220"> | <img src="docs/screenshots/02-dashboard.jpeg" width="220"> | <img src="docs/screenshots/03-nova-entrega.jpeg" width="220"> |
+
+| Permissão da câmera | Permissão de localização | Formulário preenchido |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/04-permissao-camera.jpeg" width="220"> | <img src="docs/screenshots/05-permissao-gps.jpeg" width="220"> | <img src="docs/screenshots/06-formulario-preenchido.jpeg" width="220"> |
+
+| Permissão de notificação | Histórico de entregas |
+|:---:|:---:|
+| <img src="docs/screenshots/07-permissao-notificacao.jpeg" width="220"> | <img src="docs/screenshots/08-historico.jpeg" width="220"> |
+
 ## 1. Instalar dependências
 ```bash
 npm install
