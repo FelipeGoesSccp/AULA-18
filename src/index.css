@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0b1f3a;
+  --color-navy-soft: #16315a;
+  --color-signal: #f2600c;
+  --color-signal-dark: #d24f04;
+  --color-paper: #f4f6fa;
+  --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--color-paper); color: #0f172a; font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--color-signal); outline-offset: 2px; }
