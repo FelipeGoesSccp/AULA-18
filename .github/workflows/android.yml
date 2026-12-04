@@ -33,7 +33,8 @@ jobs:
       - name: Sincronizar Capacitor
         run: npx cap sync android
 
-      - uses: android-actions/setup-android@v3
+      - name: Aceitar licenças do Android SDK
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
 
       - name: Compilar APK (debug)
         working-directory: android
